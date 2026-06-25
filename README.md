@@ -27,11 +27,9 @@ While building this project, I practiced:
 - Structuring web pages with semantic HTML
 - Improving UI design skills
 
-## How to Run
+## Project Link
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Run `INDEX.HTML` in your browser.
+ Live Demo:- file:///c%3A/Users/user/Desktop/NETFLIX%20CLONE/ASSESTS/INDEX.HTML
 
 ## Future Improvements
 
